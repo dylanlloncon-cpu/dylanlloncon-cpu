@@ -11,7 +11,7 @@ Construyo **webs y sistemas para pequeños negocios**: páginas que atraen clien
 
 | Proyecto | Para qué negocio | Demo |
 |---|---|---|
-| _Landing page de negocio_ | Cualquier pyme | _pronto_ |
+| [Landing de amasandería](https://github.com/dylanlloncon-cpu/landing-negocio) — hornadas en vivo, precios y pedidos por WhatsApp | Panaderías, almacenes, cualquier pyme | [Ver demo](https://01-landing-negocio.vercel.app) |
 | _Carta digital con QR_ | Restaurantes y cafés | _pronto_ |
 | _Catálogo con pedidos por WhatsApp_ | Tiendas y emprendedores | _pronto_ |
 | _Sistema de reservas_ | Barberías, estética, talleres | _pronto_ |
