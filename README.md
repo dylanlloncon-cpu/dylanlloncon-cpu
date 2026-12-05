@@ -12,7 +12,7 @@ Construyo **webs y sistemas para pequeños negocios**: páginas que atraen clien
 | Proyecto | Para qué negocio | Demo |
 |---|---|---|
 | [Landing de amasandería](https://github.com/dylanlloncon-cpu/landing-negocio) — hornadas en vivo, precios y pedidos por WhatsApp | Panaderías, almacenes, cualquier pyme | [Ver demo](https://01-landing-negocio.vercel.app) |
-| _Carta digital con QR_ | Restaurantes y cafés | _pronto_ |
+| [Carta digital con QR por mesa](https://github.com/dylanlloncon-cpu/carta-qr) — categorías, buscador y tarjetas QR imprimibles | Restaurantes, cafés, fuentes de soda | [Ver demo](https://02-carta-qr.vercel.app/?mesa=5) |
 | _Catálogo con pedidos por WhatsApp_ | Tiendas y emprendedores | _pronto_ |
 | _Sistema de reservas_ | Barberías, estética, talleres | _pronto_ |
 
